@@ -7,7 +7,7 @@ sources:
     checked: "2026-12-17"
   S2:
     name: "GitLFSシステム構成設計書(Unity向け)"
-    url: "https://app.notion.com/p/2ddf2fd6925e80558af7d02aebca43b3"
+    url: "https://github.com/takechi-labs/jayt-knowledgebase-shared/blob/main/deliverable/GitLFSシステム構成設計書.md"
     checked: "2026-12-17"
   S3:
     name: "Cloudflare R2: Authentication"
